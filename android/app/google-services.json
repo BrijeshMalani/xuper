@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "520990531928",
+    "project_id": "com-peliculastv-info-xupertv",
+    "storage_bucket": "com-peliculastv-info-xupertv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:520990531928:android:bab2f94da57e2f46d0c52d",
+        "android_client_info": {
+          "package_name": "com.peliculastv.info.xupertv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGt8stEQDNbiLitj5owrNNzUYfK_VMXfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
